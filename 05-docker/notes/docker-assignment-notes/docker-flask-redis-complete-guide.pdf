@@ -1,0 +1,226 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [6 0 R 8 0 R 10 0 R 12 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3852 >>
+stream
+0.02 0.43 0.40 rg 0 835 595 7 re f
+BT /F2 10 Tf 0.02 0.43 0.40 rg 1 0 0 1 44 802 Tm (COMPLETE GUIDE  /  APPLICATION) Tj ET
+BT /F2 29 Tf 0.09 0.16 0.26 rg 1 0 0 1 44 755 Tm (Inside the Flask app) Tj ET
+BT /F1 11 Tf 0.10 0.25 0.34 rg 1 0 0 1 45 720 Tm (Follow the Python code from the browser request to Redis) Tj ET
+0.88 0.96 0.97 rg 44 614 155 55 re f
+BT /F2 13 Tf 0.10 0.17 0.25 rg 1 0 0 1 56 649 Tm (Browser) Tj ET
+BT /F3 10 Tf 0.10 0.17 0.25 rg 1 0 0 1 56 630 Tm (127.0.0.1:5002) Tj ET
+0.88 0.96 0.97 rg 220 614 155 55 re f
+BT /F2 13 Tf 0.10 0.17 0.25 rg 1 0 0 1 232 649 Tm (Flask) Tj ET
+BT /F3 10 Tf 0.10 0.17 0.25 rg 1 0 0 1 232 630 Tm (container port 5000) Tj ET
+0.88 0.96 0.97 rg 396 614 155 55 re f
+BT /F2 13 Tf 0.10 0.17 0.25 rg 1 0 0 1 408 649 Tm (Redis) Tj ET
+BT /F3 10 Tf 0.10 0.17 0.25 rg 1 0 0 1 408 630 Tm (redis:6379) Tj ET
+BT /F3 12 Tf 0.10 0.17 0.25 rg 1 0 0 1 201 638 Tm (->) Tj ET
+BT /F3 12 Tf 0.10 0.17 0.25 rg 1 0 0 1 377 638 Tm (->) Tj ET
+0.93 0.95 0.96 rg 44 340 507 259 re f
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 580 Tm (from flask import Flask) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 566 Tm (from redis import Redis) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 552 Tm () Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 538 Tm (app = Flask\(__name__\)) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 524 Tm (redis_client = Redis\(host="redis", port=6379\)) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 510 Tm () Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 496 Tm (@app.route\("/"\)) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 482 Tm (def home\(\):) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 468 Tm (    return "Hello from my Docker assignment!") Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 454 Tm () Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 440 Tm (@app.route\("/count"\)) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 426 Tm (def count\(\):) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 412 Tm (    visits = redis_client.incr\("visits"\)) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 398 Tm (    return f"Visit count: {visits}") Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 384 Tm () Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 370 Tm (if __name__ == "__main__":) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 356 Tm (    app.run\(host="0.0.0.0", port=5000\)) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 328 Tm (Read the request one line at a time) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 304 Tm (The route decorator links a URL path to the function below it. The homepage returns a) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 289 Tm (welcome message. The /count route updates the scoreboard each time it is requested.) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 265 Tm (Redis\(host="redis", port=6379\) configures the client. INCR sends the update to the) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 250 Tm (Redis server. The quoted "visits" names the Redis key. The Python variable visits) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 235 Tm (holds the returned number for this request.) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 211 Tm (If Redis has 5, INCR stores 6 and returns 6. The f-string inserts that number into the) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 196 Tm (text Flask sends back. A missing key starts from zero before the increment.) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 172 Tm (The __main__ check starts the server when Python runs this file directly. Binding to) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 157 Tm (0.0.0.0 lets Flask accept traffic Docker forwards into the container.) Tj ET
+0.82 0.89 0.92 rg 44 43 507 1 re f
+BT /F2 8 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 26 Tm (DOCKER ASSIGNMENT 1  /  FLASK + REDIS) Tj ET
+BT /F3 8 Tf 0.10 0.17 0.25 rg 1 0 0 1 516 26 Tm (01 / 04) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2941 >>
+stream
+0.02 0.43 0.40 rg 0 835 595 7 re f
+BT /F2 10 Tf 0.02 0.43 0.40 rg 1 0 0 1 44 802 Tm (COMPLETE GUIDE  /  IMAGE BUILD) Tj ET
+BT /F2 29 Tf 0.09 0.16 0.26 rg 1 0 0 1 44 755 Tm (From code to container) Tj ET
+BT /F1 11 Tf 0.10 0.25 0.34 rg 1 0 0 1 45 720 Tm (What each Dockerfile instruction contributes) Tj ET
+0.93 0.95 0.96 rg 44 562 507 105 re f
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 648 Tm (FROM python:3.12-slim) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 634 Tm (WORKDIR /app) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 620 Tm (RUN pip install --no-cache-dir flask redis) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 606 Tm (COPY app.py .) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 592 Tm (EXPOSE 5000) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 578 Tm (CMD ["python", "app.py"]) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 550 Tm (FROM and WORKDIR) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 526 Tm (Use the Python 3.12 slim base image and set /app as the working directory inside the) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 511 Tm (image.) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 487 Tm (RUN) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 463 Tm (Install Flask and the Python Redis client during the build. The client is the tool) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 448 Tm (Flask uses to contact the separate Redis server. The no-cache flag tells pip to skip) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 433 Tm (its download cache.) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 409 Tm (COPY) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 385 Tm (Copy app.py from the build context into the image. The destination dot refers to /app) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 370 Tm (because of WORKDIR.) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 346 Tm (EXPOSE) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 322 Tm (Document that the application listens on container port 5000. Compose publishes that) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 307 Tm (port via the ports setting.) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 283 Tm (CMD) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 259 Tm (Set python app.py as the default startup command. Think of RUN as stocking the room) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 244 Tm (and CMD as opening it for business.) Tj ET
+0.93 0.95 0.96 rg 44 194 507 35 re f
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 210 Tm (docker build -t docker-assignment-1 .) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 182 Tm (The last dot here means the project directory is the build context. The tag names the) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 167 Tm (image so you can refer to it later.) Tj ET
+0.82 0.89 0.92 rg 44 43 507 1 re f
+BT /F2 8 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 26 Tm (DOCKER ASSIGNMENT 1  /  FLASK + REDIS) Tj ET
+BT /F3 8 Tf 0.10 0.17 0.25 rg 1 0 0 1 516 26 Tm (02 / 04) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 3413 >>
+stream
+0.02 0.43 0.40 rg 0 835 595 7 re f
+BT /F2 10 Tf 0.02 0.43 0.40 rg 1 0 0 1 44 802 Tm (COMPLETE GUIDE  /  NETWORK) Tj ET
+BT /F2 29 Tf 0.09 0.16 0.26 rg 1 0 0 1 44 755 Tm (How Compose connects it) Tj ET
+BT /F1 11 Tf 0.10 0.25 0.34 rg 1 0 0 1 45 720 Tm (The browser and Flask use different addresses) Tj ET
+0.93 0.95 0.96 rg 44 548 507 119 re f
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 648 Tm (services:) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 634 Tm (  web:) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 620 Tm (    build: .) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 606 Tm (    ports:) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 592 Tm (      - "127.0.0.1:5002:5000") Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 578 Tm (  redis:) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 564 Tm (    image: redis:7) Tj ET
+0.88 0.96 0.97 rg 44 492 155 55 re f
+BT /F2 13 Tf 0.10 0.17 0.25 rg 1 0 0 1 56 527 Tm (Browser) Tj ET
+BT /F3 10 Tf 0.10 0.17 0.25 rg 1 0 0 1 56 508 Tm (127.0.0.1:5002) Tj ET
+0.88 0.96 0.97 rg 220 492 155 55 re f
+BT /F2 13 Tf 0.10 0.17 0.25 rg 1 0 0 1 232 527 Tm (Flask) Tj ET
+BT /F3 10 Tf 0.10 0.17 0.25 rg 1 0 0 1 232 508 Tm (container port 5000) Tj ET
+0.88 0.96 0.97 rg 396 492 155 55 re f
+BT /F2 13 Tf 0.10 0.17 0.25 rg 1 0 0 1 408 527 Tm (Redis) Tj ET
+BT /F3 10 Tf 0.10 0.17 0.25 rg 1 0 0 1 408 508 Tm (redis:6379) Tj ET
+BT /F3 12 Tf 0.10 0.17 0.25 rg 1 0 0 1 201 516 Tm (->) Tj ET
+BT /F3 12 Tf 0.10 0.17 0.25 rg 1 0 0 1 377 516 Tm (->) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 468 Tm (From your Mac to Flask) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 444 Tm (The port mapping reads bind address : host port : container port. Your Mac listens at) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 429 Tm (127.0.0.1:5002 and forwards requests to Flask on 5000. The loopback bind keeps the) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 414 Tm (published port local to the Mac.) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 390 Tm (From Flask to Redis) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 366 Tm (Compose creates a default network and registers the service names on it. Think of it) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 351 Tm (as a shared hallway with a door labelled redis. Flask uses redis:6379 to find that) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 336 Tm (door. Inside Flask, localhost refers to the Flask container itself.) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 312 Tm (build: . builds the web image from your Dockerfile. image: redis:7 uses the ready-made) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 297 Tm (Redis server image. Redis can accept requests on its internal port without a host port) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 282 Tm (mapping.) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 258 Tm (The link to your MySQL lab) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 234 Tm (You used mydb:3306 to reach MySQL. The same idea works here with redis:6379. Docker) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 219 Tm (supplies name resolution and connectivity. The app supplies the command it wants the) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 204 Tm (database to execute.) Tj ET
+0.82 0.89 0.92 rg 44 43 507 1 re f
+BT /F2 8 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 26 Tm (DOCKER ASSIGNMENT 1  /  FLASK + REDIS) Tj ET
+BT /F3 8 Tf 0.10 0.17 0.25 rg 1 0 0 1 516 26 Tm (03 / 04) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 3409 >>
+stream
+0.02 0.43 0.40 rg 0 835 595 7 re f
+BT /F2 10 Tf 0.02 0.43 0.40 rg 1 0 0 1 44 802 Tm (COMPLETE GUIDE  /  PRACTICE) Tj ET
+BT /F2 29 Tf 0.09 0.16 0.26 rg 1 0 0 1 44 755 Tm (Run, test and debug) Tj ET
+BT /F1 11 Tf 0.10 0.25 0.34 rg 1 0 0 1 45 720 Tm (Use the error message to find where the request stopped) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 658 Tm (Build and verify) Tj ET
+0.93 0.95 0.96 rg 44 580 507 63 re f
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 624 Tm (docker compose up -d --build) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 610 Tm (docker compose ps -a) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 596 Tm (docker compose exec redis redis-cli GET visits) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 568 Tm (The first command builds and starts the stack in the background. The second shows) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 553 Tm (whether both containers are up. Compare GET visits with the last /count response.) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 538 Tm (Opening the welcome page leaves the counter unchanged.) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 514 Tm (Port is already allocated) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 490 Tm (Something else claimed host port 5002. In this assignment, assignment-web was the) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 475 Tm (earlier standalone container to check for. The first command below helps identify who) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 460 Tm (owns the port. Use the stop command if assignment-web appears.) Tj ET
+0.93 0.95 0.96 rg 44 382 507 63 re f
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 426 Tm (docker ps --filter publish=5002) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 412 Tm (docker stop assignment-web) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 398 Tm (docker compose up -d) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 370 Tm (Connection refused or a page error) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 346 Tm (If the browser cannot connect, check web status and the port mapping. If / works but) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 331 Tm (/count fails, check web logs for a Redis error, then check the Redis service name,) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 316 Tm (port and readiness.) Tj ET
+0.93 0.95 0.96 rg 44 252 507 49 re f
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 282 Tm (docker compose logs --tail=30 web) Tj ET
+BT /F3 10 Tf 0.24 0.16 0.42 rg 1 0 0 1 56 268 Tm (docker compose exec redis redis-cli ping) Tj ET
+BT /F2 16 Tf 0.03 0.37 0.39 rg 1 0 0 1 44 240 Tm (Check yourself) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 216 Tm (What happens if you refresh / when the count is 6? It stays at 6. What happens if) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 201 Tm (Flask uses localhost for Redis? Flask looks inside its own container.) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 177 Tm (To finish the session, docker compose down removes the Compose containers and their) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 162 Tm (default network. This example has no named volume for keeping the counter across that) Tj ET
+BT /F1 11 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 147 Tm (teardown.) Tj ET
+0.82 0.89 0.92 rg 44 43 507 1 re f
+BT /F2 8 Tf 0.10 0.17 0.25 rg 1 0 0 1 44 26 Tm (DOCKER ASSIGNMENT 1  /  FLASK + REDIS) Tj ET
+BT /F3 8 Tf 0.10 0.17 0.25 rg 1 0 0 1 516 26 Tm (04 / 04) Tj ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000135 00000 n 
+0000000205 00000 n 
+0000000280 00000 n 
+0000000348 00000 n 
+0000000494 00000 n 
+0000004398 00000 n 
+0000004544 00000 n 
+0000007537 00000 n 
+0000007685 00000 n 
+0000011151 00000 n 
+0000011299 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+14761
+%%EOF
