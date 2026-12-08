@@ -3,7 +3,7 @@ name: Check Terraform formatting
 on:
   push:
     paths:
-      - '08-cicd/challenge-2/**'
+      - '08-cicd/projects/challenge-2/**'
       - '.github/workflows/terraform-format.yml'
 
 permissions:
@@ -22,4 +22,4 @@ jobs:
           terraform_version: '1.17.1'
 
       - name: Check the formatting of main.tf
-        run: terraform fmt -check -diff 08-cicd/challenge-2/main.tf
+        run: terraform fmt -check -diff 08-cicd/projects/challenge-2/main.tf
