@@ -1,3 +1,3 @@
 output "message" {
-  value     = "Hello from Challenge 2"
+  value = "Hello from Challenge 2"
 }
