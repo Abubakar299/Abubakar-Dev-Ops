@@ -1,0 +1,26 @@
+name: Build and publish Docker image
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+    
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v4
+        with:
+          username: abubakar29
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Build and publish the Flask image
+        run: |
+          docker build -t abubakar29/coderco-flask:latest ./05-docker/projects/docker-assignment-1
+          docker push abubakar29/coderco-flask:latest
