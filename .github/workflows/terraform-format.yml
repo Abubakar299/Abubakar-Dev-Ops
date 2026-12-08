@@ -1,0 +1,25 @@
+name: Check Terraform formatting
+
+on:
+  push:
+    paths:
+      - '08-cicd/challenge-2/**'
+      - '.github/workflows/terraform-format.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: '1.17.1'
+
+      - name: Check the formatting of main.tf
+        run: terraform fmt -check -diff 08-cicd/challenge-2/main.tf
